@@ -1,0 +1,3 @@
+/home/discente/Downloads/TOPICOS_DE_PROGRAMACAO-main (Cópia)-20261112T165239Z-1-001/TOPICOS_DE_PROGRAMACAO-main (Cópia)/Trabalho-SegundoTrimestre/conanEX/build/CMakeFiles/jogo.dir
+/home/discente/Downloads/TOPICOS_DE_PROGRAMACAO-main (Cópia)-20261112T165239Z-1-001/TOPICOS_DE_PROGRAMACAO-main (Cópia)/Trabalho-SegundoTrimestre/conanEX/build/CMakeFiles/edit_cache.dir
+/home/discente/Downloads/TOPICOS_DE_PROGRAMACAO-main (Cópia)-20261112T165239Z-1-001/TOPICOS_DE_PROGRAMACAO-main (Cópia)/Trabalho-SegundoTrimestre/conanEX/build/CMakeFiles/rebuild_cache.dir

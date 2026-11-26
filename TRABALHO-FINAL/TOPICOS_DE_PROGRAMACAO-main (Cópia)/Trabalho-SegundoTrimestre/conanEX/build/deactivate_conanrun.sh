@@ -1,0 +1,1 @@
+. "/home/discente/Downloads/TOPICOS_DE_PROGRAMACAO-main (Cópia)-20261112T165239Z-1-001/TOPICOS_DE_PROGRAMACAO-main (Cópia)/Trabalho-SegundoTrimestre/conanEX/build/deactivate_conanrunenv-release-x86_64.sh"
